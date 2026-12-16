@@ -1,0 +1,39 @@
+import streamlit as st
+import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+import pickle 
+from catboost import CatBoostRegressor
+
+st.title("California housing Machine Learning Problem")
+
+# Best_model = pickle.load(open('best_mode_CB.pkl','rb'))
+
+# get the input data from the user which i need to predict the housing price
+
+st.sidebar.header("user input parameters")
+MedInc = st.sidebar.slider("Median Income", 20000,150000,20000)
+
+
+
+
+
+
+
+# convert the input data into a dataframe
+input_data = pd.DataFrame({
+    "MedInc" :[MedInc]
+
+
+
+
+
+})
+
+# make prediction using the best model
+prediction = Best_model.predict(input_data)[0]
+
+if st.button("predict"):,
+        st.write(f"The Predict price of the house is : ${prediction[0]:,.2f}")
+else:
+    st.write("please click "predict" button to see the prediction housing price")
