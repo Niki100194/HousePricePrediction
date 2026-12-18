@@ -6,7 +6,7 @@ import matplotlib.pyplot as plt
 import pickle
 from catboost import CatBoostRegressor
 
-st.title("California Housing Machine Learning Problem")
+st.title("California Housing Machine Learning Problem - ")
 
 best_model = pickle.load(open('best_model_CB.pkl', 'rb'))
 
