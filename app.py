@@ -6,7 +6,7 @@ import matplotlib.pyplot as plt
 import pickle
 from catboost import CatBoostRegressor
 
-st.title("California Housing Machine Learning Problem - Machine Leraning Problem")
+st.title("California Housing Machine Learning Problem -")
 
 best_model = pickle.load(open('best_model_CB.pkl', 'rb'))
 
@@ -35,10 +35,10 @@ input_data = pd.DataFrame({
 })
 
 # Make prediction using the best model 
-Prediction = best_model.predict(input_data)[0]
+Predict = best_model.predict(input_data)[0]
 
 if st.button("Predict"):
 
-    st.write(f"Predicted Hose Price : ${Prediction:.2f}")
+    st.write(f"Predicted Hose Price : ${Predict:.2f}")
 else:
     st.write("Please Click the 'Predict' Button to see predicted house price.")
