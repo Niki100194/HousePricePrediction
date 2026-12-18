@@ -37,7 +37,7 @@ input_data = pd.DataFrame({
 # Make prediction using the best model 
 Prediction = best_model.predict(input_data)[0]
 
-if st.button("Predict"):
+if st.button("Prediction"):
 
     st.write(f"Predicted Hose Price : ${Prediction:.2f}")
 else:
